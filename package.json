@@ -13,5 +13,13 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rhafaelvillones/VILLONES-GetPizza-2026.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rhafaelvillones/VILLONES-GetPizza-2026/issues"
+  },
+  "homepage": "https://github.com/rhafaelvillones/VILLONES-GetPizza-2026#readme",
   "description": ""
 }

@@ -1,5 +1,5 @@
-const tabButtons = document.querySelectorAll(".eventTab");
-const tabContents = document.querySelectorAll(".eventItem");
+const tabButtons = document.querySelectorAll(".eventTab, .menuTab");
+const tabContents = document.querySelectorAll(".eventItem, .menuItem");
 
 tabButtons.forEach((button) => {
   button.addEventListener("click", () => {
