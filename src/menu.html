@@ -42,7 +42,7 @@
     <!-- banner -->
     <section class="pt-33 md:pb-0">
       <div class="container">
-        <ul class="text-primary flex gap-1 text-center">
+        <ul class="text-primary flex gap-1 text-center wrapper">
           <li class="mx-auto">
             <i class="fa-solid fa-bullhorn"></i>
             <small class="font-bold">
@@ -66,11 +66,11 @@
       </div>
     </section>
 
-    <!-- offer -->
+    <!-- menu -->
     <section class="py-12 md:py-20 bg-tertiary text-white">
       <div class="container">
         <!-- wrapper -->
-        <div>
+        <div class="wrapper">
           <!-- links -->
           <div class="flex justify-between bg-secondary p-5 rounded-3xl mb-10">
             <h4 class="menuTab active" id="tabs-1">PIZZA</h4>
@@ -592,10 +592,10 @@
     </section>
 
     <!-- subscribe -->
-    <section class="py-12 md:pt-20 md:pb-0 bg-primary">
+    <section class="py-12 md:pb-0 bg-primary">
       <div class="container">
         <!-- wrapper -->
-        <div class="grid grid-cols-1 md:grid-cols-2">
+        <div class="wrapper grid grid-cols-1 md:grid-cols-2">
           <!-- img -->
           <img class="hidden md:grid" src="../IMG/chef.png" alt="" />
           <!-- text -->
@@ -604,17 +604,14 @@
             <p class="text-white/90 mb-6">
               and get a 10% off bill offers and invites
             </p>
-            <!-- Form -->
-            <form action="home.html">
-              <div class="flex bg-white w-90 md:w-120 mx-auto">
-                <input
-                  type="text"
-                  placeholder="YOUR EMAIL ADDRESS"
-                  class="flex-1 px-4 py-3 text-sm text-black outline-none"
-                />
-                <a href="#" class="btn btn-secondary m-3">SUBSCRIBE</a>
-              </div>
-            </form>
+            <div class="flex bg-white w-90 md:w-120 mx-auto">
+              <input
+                type="text"
+                placeholder="YOUR EMAIL ADDRESS"
+                class="flex-1 px-4 py-3 text-sm text-black outline-none"
+              />
+              <a href="#" class="btn btn-secondary m-3">SUBSCRIBE</a>
+            </div>
           </div>
         </div>
       </div>
@@ -624,7 +621,7 @@
     <footer class="py-12">
       <div class="container">
         <!-- wrapper -->
-        <div class="flex flex-col text-center gap-5">
+        <div class="wrapper flex flex-col text-center gap-5">
           <!-- logo -->
           <img class="mx-auto" src="../IMG/LOGO.png" alt="" />
           <!-- detail -->

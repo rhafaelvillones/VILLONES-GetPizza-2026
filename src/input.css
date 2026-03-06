@@ -42,6 +42,9 @@
   .container {
     @apply max-w-7xl w-full mx-auto px-4;
   }
+  .wrapper {
+    @apply md:mx-50;
+  }
   h1 {
     @apply text-[clamp(2rem,6vw,3rem)] font-bold;
   }
@@ -77,7 +80,7 @@
     md:shadow-none md:px-0 md:pb-0;
   }
   .toggleMenu span {
-    @apply inline-block w-5 h-1 rounded-xl bg-primary;
+    @apply inline-block w-5 h-1 rounded-xl bg-primary cursor-pointer;
   }
   .toggleMenu span:first-child {
     @apply w-8;
@@ -109,14 +112,14 @@
     @apply bg-secondary text-black hover:bg-secondary/80;
   }
   .btn-primary {
-    @apply bg-primary text-white border  hover:bg-primary/80;
+    @apply bg-primary text-white  hover:bg-primary/80;
   }
   .btn-tertiary {
     @apply bg-tertiary text-white border border-primary hover:bg-white hover:text-tertiary;
   }
 
   .pic {
-    @apply rounded-4xl border-black border border-10 w-80 ml-10 md:mb-40 md:ml-40;
+    @apply rounded-4xl border-black border border-10 w-80 ml-10 md:mb-40;
   }
   .pic:last-child {
     @apply absolute left-18 top-45;
@@ -188,7 +191,7 @@
   }
 
   .menuTab {
-    @apply cursor-pointer text-tertiary border-r px-3 border-white md:px-20;
+    @apply cursor-pointer text-tertiary border-r px-3 border-white md:px-12;
   }
   .menuTab:last-child {
     @apply border-none;
@@ -197,7 +200,7 @@
     @apply text-primary;
   }
   .menuItemWrap {
-    @apply grid grid-cols-3 ;
+    @apply grid grid-cols-3 gap-5;
   }
   .menuItem {
     @apply hidden lg:hidden;
@@ -206,7 +209,7 @@
     @apply block lg:block;
   }
   .menuCard {
-    @apply md:border rounded-2xl text-center py-3 px-3 md:pb-3 md:pt-6 md:px-6 lg:w-100 md:w-80;
+    @apply md:border rounded-2xl text-center py-3 px-3 md:pb-3 md:pt-6 md:px-6 md:w-90;
   }
   .menuCard h4 {
     @apply md:py-3;
@@ -217,8 +220,11 @@
   .menuCard li {
     @apply text-secondary md:py-3;
   }
-
   .menuCard a {
     @apply my-2 px-3 py-2 md:px-6 md:py-3;
+  }
+  form textarea,
+  form input {
+    @apply w-full px-4 py-2 md:py-4 border border-black/30  bg-white rounded-xl mb-3 focus:ring-2 focus:ring-blue-500 focus:outline-none;
   }
 }

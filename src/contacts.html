@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Get Pizza</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link rel="icon" href="../IMG/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="py-7 fixed shadow-md w-full z-50">
+      <div class="container">
+        <!-- wrapper -->
+        <div class="flex justify-between items-center">
+          <!-- logo -->
+          <img class="flex items-center h-18" src="../IMG/LOGO.png" alt="" />
+          <!-- nav -->
+          <nav class="headerNav">
+            <ul>
+              <li><a href="./home.html">HOME</a></li>
+              <li><a href="./about.html">ABOUT</a></li>
+              <li><a href="./menu.html">MENU</a></li>
+              <li><a href="./contacts.html">CONTACTS</a></li>
+            </ul>
+          </nav>
+          <!-- toggle menu -->
+          <div class="toggleMenu">
+            <span></span>
+            <span></span>
+          </div>
+          <!-- transparent -->
+          <div class="transparent"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- banner -->
+    <section class="pt-33 pb-12 md:pb-20">
+      <div class="container">
+        <ul class="text-primary flex gap-1 text-center">
+          <li class="mx-auto">
+            <i class="fa-solid fa-bullhorn"></i>
+            <small class="font-bold">
+              This website provides information about our store. Online
+              transactions are coming soon.
+            </small>
+          </li>
+        </ul>
+        <!-- wrapper -->
+        <div class="grid grid-cols-1">
+          <div class="mx-auto mt-5">
+            <iframe
+              class="md:w-280"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3870.372058564885!2d121.3454663758684!3d14.055193590195447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd5cd2d6006569%3A0x9075b8a72b9d5fb0!2sFrontline%20Business%20Solutions%2C%20Inc.!5e0!3m2!1sen!2sph!4v1772754056696!5m2!1sen!2sph"
+              width="450"
+              height="550"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="bg-secondary py-12 md:py-20">
+      <div class="container">
+        <div class="title">
+          <h2 class="text-center md:pb-5">GET IN TOUCH</h2>
+        </div>
+        <div class="wrapper">
+          <form class="flex flex-col md:w-200 mx-auto" action="contacts.html">
+            <div class="flex flex-row gap-2">
+              <input type="text" placeholder="First Name" />
+              <input type="text" placeholder="Last Name" />
+            </div>
+            <input type="text" placeholder="Email Address" />
+            <input type="text" placeholder="Subject" />
+            <textarea class="pb-20 md:pb-30" placeholder="Message"></textarea>
+            <button class="btn btn-primary mt-5 mx-auto">SUBMIT FORM</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="py-12">
+      <div class="container">
+        <!-- wrapper -->
+        <div class="wrapper flex flex-col text-center gap-5">
+          <!-- logo -->
+          <img class="mx-auto" src="../IMG/LOGO.png" alt="" />
+          <!-- detail -->
+          <div class="gap-5 text-black grid grid-cols-1 md:grid-cols-3">
+            <!-- address -->
+            <div class="footerDetail">
+              <h5>ADDRESS</h5>
+              <p>570 8th Ave, New York, NY</p>
+              <p>10018 United States</p>
+            </div>
+            <!-- book -->
+            <div class="footerDetail">
+              <h5>BOOK A TABLE</h5>
+              <p>Dogfood Och Sliders Foodtruck.</p>
+              <p>Under Om Oss Kan Ni Lasa</p>
+            </div>
+            <!-- open -->
+            <div class="footerDetail">
+              <h5>OPENING HOURS</h5>
+              <p>Monday — Friday</p>
+              <p>10:00 AM - 11:00 PM</p>
+            </div>
+          </div>
+          <p class="text-primary">0123456987</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- script -->
+    <script src="../js/toggle-menu.js"></script>
+    <script src="../js/tab.js"></script>
+  </body>
+</html>
